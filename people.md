@@ -12,6 +12,7 @@ I feel fortunate to have worked with these excellent minds over the years
 
 ## Current students
 - **Andrea Zerio** (PhD Mar 2026 from Aalborg University Copenhagen, Denmark)
+- **Kehan Liu** (MS Mar 2026 from National University Singapore, Singapore)  (**AAAI**×1) **Co-supervised with Dr. Yao Yinghua**
 
 ## Alumni
 
