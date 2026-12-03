@@ -7,6 +7,10 @@ type: publications
 
 ## Publications in  AI + X（① equal contributions, # corresponding author)
 
+1. [**PETA:Parameter-Efficient Test-Time Adaptation for Virtual Screening**](https://yuangang-pan.github.io/publications/)\
+Jia-Qi Lin, Yinghua Yao, Chang-Dong Wang, Yew-Soon Ong, **Yuangang Pan**. \
+*Proceedings of the 41th AAAI Conference on Artificial Intelligence*. (2027). [pdf](https://yuangang-pan.github.io/publications/)
+
 1. [**From Structure to Function: Preference Alignment for Function-Aware Protein Inverse Folding**](https://openreview.net/forum?id=Yfl7e1elRZ#discussion)\
 Tamatgar Nilufer①, Soobin Park①, Yinghua Yao①, Xixian Chen, **Yuangang Pan**. \
 *Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)*. AI4Sciences Track. (2026). [pdf](https://github.com/Yuangang-Pan/Yuangang-Pan.github.io/blob/master/Publications/KDD2026.pdf)
@@ -44,6 +48,10 @@ Jing Du, **Yuangang Pan**, Jiyang Jiang, Yue Liu, Ben C. P. Lam, Aletta Schutte,
 *Neural Computation*. 32(8): 1499-1530 (2020) (**IF:3.278, Q1**)
 
 ## Publications in Machine Learning（# corresponding author)
+
+1. [**KATA: KL-Aware Token-Level Capacity Allocation for Constrained Preference Optimization**](https://yuangang-pan.github.io/publications/)\
+Kehan Liu, Yinghua Yao, Zhiqiang Zhong, Lixin Duan, **Yuangang Pan**. \
+*Proceedings of the 41th AAAI Conference on Artificial Intelligence*. (2027). [pdf](https://yuangang-pan.github.io/publications/)
 
 1. [**The Reward Model Selection Crisis in Personalized Alignment**](https://arxiv.org/pdf/2512.23067)\
 Fady Rezk, **Yuangang Pan**, Chuan-Sheng Foo, Xun Xu, Nancy Chen, Henry Gouk, Timothy Hospedales.\
