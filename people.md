@@ -13,6 +13,10 @@ I feel fortunate to have worked with these excellent minds over the years
 ## Current students
 - **Andrea Zerio** (PhD Mar 2026 from Aalborg University Copenhagen, Denmark)
 - **Kehan Liu** (MS Mar 2026 from National University Singapore, Singapore)  (**AAAI**×1, **ICLR**×1) **Co-supervised with Dr. Yao Yinghua**
+- **Jialin Zhang** (MS Jun 2026 from National University Singapore, Singapore)  (**ICLR**×1) **Co-supervised with Dr. Yao Yinghua**
+- **Yuting Zhong** (MS Dec 2026 from University of Macau, China)
+- **Chubo Deng** (BS Dec 2026 from University of Electronic Science and Technology of China (UESTC), China)
+
 
 ## Alumni
 
