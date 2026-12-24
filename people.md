@@ -5,10 +5,11 @@ title: Research Group
 type: people
 ---
 
-I feel fortunate to have worked with these excellent minds over the years
+I feel fortunate to work with this talented group of researchers and students across institutions.
 
-## Research Scientist
-- **Dr. Lin Jiaqi** (Since Aug 2025) (**IJCAI**×1，**AAAI**×1)
+## Research Staff
+- **Dr. Lin Jiaqi** (CFAR A*STAR Since Aug 2025) (**IJCAI**×1，**AAAI**×1)
+- **Dr. Piao Tong** (SIAS UESTC Since Nov 2026)
 
 ## Current students
 - **Andrea Zerio** (PhD Mar 2026 from Aalborg University Copenhagen, Denmark)
@@ -40,8 +41,6 @@ I feel fortunate to have worked with these excellent minds over the years
 - **Gao Yineng** (MS Feb 2025 - Jun 2025 from Nanyang Technological University, Singapore)
 
 ### Bachelor Students
-<!--
 - **Soobin Park** (BS Sep 2025 - Dec 2025 from Yonsei University, Korea) (**GEM@ICLR**×1,  **KDD**×1) **Co-supervised with Dr. Yao Yinghua**
--->
 - **Julie Kate Cheong** (BS Feb 2025 - Aug 2025 from Nanyang Technological University, Singapore)
 - **Guo Huixuan** (BS Jan 2024 - Jun 2025 from Nanyang Technological University, Singapore) (**TD**×1), **now PhD candidate at MIT**
