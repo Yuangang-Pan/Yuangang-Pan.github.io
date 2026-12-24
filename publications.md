@@ -8,11 +8,11 @@ type: publications
 ## Publications in  AI + X（① equal contributions, # corresponding author)
 
 1. [**PETA:Parameter-Efficient Test-Time Adaptation for Virtual Screening**](https://yuangang-pan.github.io/publications/)\
-Jia-Qi Lin, Yinghua Yao, Chang-Dong Wang, Yew-Soon Ong, **Yuangang Pan**. \
+Jia-Qi Lin, Yinghua Yao#, Chang-Dong Wang, Yew-Soon Ong, **Yuangang Pan#**. \
 *Proceedings of the 41th AAAI Conference on Artificial Intelligence*. (2027). [pdf](https://yuangang-pan.github.io/publications/)
 
 1. [**From Structure to Function: Preference Alignment for Function-Aware Protein Inverse Folding**](https://openreview.net/forum?id=Yfl7e1elRZ#discussion)\
-Tamatgar Nilufer①, Soobin Park①, Yinghua Yao①, Xixian Chen, **Yuangang Pan**. \
+Tamatgar Nilufer①, Soobin Park①, Yinghua Yao①#, Xixian Chen, **Yuangang Pan**. \
 *Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)*. AI4Sciences Track. (2026). [pdf](https://github.com/Yuangang-Pan/Yuangang-Pan.github.io/blob/master/Publications/KDD2026.pdf)
 
 1. [**From Structure to Function: Preference Alignment for Function-Aware Protein Inverse Folding**](https://openreview.net/forum?id=sTEolR8Nn7)\
@@ -20,11 +20,11 @@ Tamatgar Nilufer①, Soobin Park①, Yinghua Yao①, Xixian Chen, **Yuangang Pan
 *ICLR 2026 Workshop on Generative and Experimental Perspectives for Biomolecular Design*. [pdf](https://github.com/Yuangang-Pan/Yuangang-Pan.github.io/blob/master/Publications/GEM_ICLR2026_Workshop.pdf)
 
 1. [**Generative Co-Design of Antibody Sequences and Structures via Black-Box Guidance in a Shared Latent Space**](https://arxiv.org/pdf/2508.11424)\
-Yinghua Yao, **Yuangang Pan**#, Xixian Chen.\
+Yinghua Yao, **Yuangang Pan#**, Xixian Chen.\
 *Proceedings of the 34rd International Joint Conference on Artificial Intelligence*. (2025).
 
 1. [**PROUD: PaRetO-gUided Diffusion Model for Multi-objective Generation**](https://github.com/Yuangang-Pan/Yuangang-Pan.github.io/blob/master/Publications/PROUD.pdf)\
-Yinghua Yao, **Yuangang Pan**#, Jing Li, Ivor W. Tsang, Xin Yao.\
+Yinghua Yao, **Yuangang Pan#**, Jing Li, Ivor W. Tsang, Xin Yao.\
 *Machine Learning*. Journal track of ECML/PKDD 2024. 10.1007/s10994-024-06575-2. [Code avaliable](https://github.com/EvaFlower/Pareto-guided-diffusion-model)
 
 1. [**The brain age of hippocampus-centred regions and associations with APOE genotype**](https://ww6.aievolution.com/hbm2401/index.cfm?do=abs.viewAbstract&style=1&abstractID=2228)\
@@ -50,11 +50,11 @@ Jing Du, **Yuangang Pan**, Jiyang Jiang, Yue Liu, Ben C. P. Lam, Aletta Schutte,
 ## Publications in Machine Learning（# corresponding author)
 
 1. [**The Router Is Already in the ARMs: Disagreement-Guided Multi-Objective Test-Time Alignment for LLMs**](https://openreview.net/forum?id=c4Ev1YuUfc)\
-Kehan Liu, Jialin Zhang, Yinghua Yao, Zhiqiang Zhong, Fei Han, Xianquan Yan, Nancy F. Chen, **Yuangang Pan**. \
+Kehan Liu, Jialin Zhang, Yinghua Yao#, Zhiqiang Zhong, Fei Han, Xianquan Yan, Nancy F. Chen, **Yuangang Pan#**. \
 *Proceedings of The 15th International Conference on Learning Representations (ICLR)*. (2027). [pdf](https://openreview.net/forum?id=c4Ev1YuUfc)
 
 1. [**KATA: KL-Aware Token-Level Capacity Allocation for Constrained Preference Optimization**](https://yuangang-pan.github.io/publications/)\
-Kehan Liu, Yinghua Yao, Zhiqiang Zhong, Lixin Duan, **Yuangang Pan**. \
+Kehan Liu, Yinghua Yao#, Zhiqiang Zhong, Lixin Duan, **Yuangang Pan#**. \
 *Proceedings of the 41th AAAI Conference on Artificial Intelligence*. (2027). [pdf](https://yuangang-pan.github.io/publications/)
 
 1. [**The Reward Model Selection Crisis in Personalized Alignment**](https://arxiv.org/pdf/2512.23067)\
@@ -62,15 +62,15 @@ Fady Rezk, **Yuangang Pan**, Chuan-Sheng Foo, Xun Xu, Nancy Chen, Henry Gouk, Ti
 *Finding of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026 finding)*. (2026).
 
 1. [**Learning Well-Structured Logits: Leveraging Vision–Language Complementarity for Open-World Test-Time Adaptation**](https://yuangang-pan.github.io/publications/)\
-Jia-Qi Lin, Yinghua Yao, Chang-Dong Wang, **Yuangang Pan**. \
+Jia-Qi Lin, Yinghua Yao, Chang-Dong Wang, **Yuangang Pan#**. \
 *Proceedings of the 35rd International Joint Conference on Artificial Intelligence (IJCAI)*. (2026).
 
 1. [**TS$^2$: Training with Sparsemax+, Testing with Softmax for Accurate and Diverse LLM Fine-Tuning**](https://openreview.net/forum?id=CylRqa82Rk)\
-Xu Ziyang①, Ananthu Rajendran Pillai①, Yinghua Yao, **Yuangang Pan**. \
+Xu Ziyang①, Ananthu Rajendran Pillai①, Yinghua Yao#, **Yuangang Pan**. \
 *Proceedings of The 14th International Conference on Learning Representations (ICLR)*. (2026).
 
 1. [**Sample Reward Soups: Query-efficient Multi-Reward Guidance for Text-to-Image Diffusion Models**](https://openreview.net/forum?id=MNVxrgRcJV)\
-Yinghua Yao, **Yuangang Pan**#, Guoji Fu, Ivor Tsang. \
+Yinghua Yao, **Yuangang Pan#**, Guoji Fu, Ivor Tsang. \
 *Proceedings of The 14th International Conference on Learning Representations (ICLR)*. (2026).
 
 1. [**Semantic Homogeneity As Demonstration: Batch-Structured Semi-Supervised In-Context Learning for Natural Language Understanding**](https://yuangang-pan.github.io/publications/)\
@@ -82,7 +82,7 @@ Chunna Li, Junshan Yin, Yuanhai Shao, **Yuangang Pan**, Weijie Chen, Yiwei Song,
 *IEEE Transactions on Artificial Intelligence*. (2025).
 
 1. [**Auto-clustering with Continuous Distribution Estimation on Centroids**](https://github.com/Yuangang-Pan/ACT-for-nonparametric-clustering)\
-**Yuangang Pan**#, Yinghua Yao, Atsushi Nitanda, Joey Tianyi Zhou, Ivor Tsang.\
+**Yuangang Pan#**, Yinghua Yao, Atsushi Nitanda, Joey Tianyi Zhou, Ivor Tsang.\
 *Machine Learning*. Journal track of ACML 2025. 10.1007/s10994-024-06575-2. [Code avaliable](https://github.com/Yuangang-Pan/ACT-for-nonparametric-clustering/tree/main)
 
 1. [**Generalized Probabilistic Graphical Modeling for Multi-view Bipartite Graph Clustering**](https://ieeexplore.ieee.org/abstract/document/11119324)\
@@ -106,7 +106,7 @@ Chunna Li, **Yuangang Pan**, Weijie Chen, Ivor W. Tsang, Yuanhai Shao \
 *Machine Learning*. (2025).
 
 1. [**Sharpening Deep Graph Clustering via Diverse Bellwethers**](https://github.com/Yuangang-Pan/Yuangang-Pan.github.io/blob/master/Publications/KBS_Pan.pdf)\
-Peiyao Zhao, Xin Li#, **Yuangang Pan**#, Ivor W.Tsang, Mingzhong Wang, Lejian Liao \
+Peiyao Zhao, Xin Li#, **Yuangang Pan#**, Ivor W.Tsang, Mingzhong Wang, Lejian Liao \
 *Knowledge-Based Systems*. (2025).
 
 1. [**Max-Mahalanobis Anchors Guidance for Multi-View Clustering**](https://ojs.aaai.org/index.php/AAAI/article/view/34406)\
@@ -114,7 +114,7 @@ Pei Zhang, **Yuangang Pan**, Siwei Wang, Shengju Yu, Huiying Xu, En Zhu, Xinwang
 *Proceedings of the 39th AAAI Conference on Artificial Intelligence*. (2025).
 
 1. [**Scalable Unpaired Multi-view Clustering with Bipartite Graph Matching**](https://www.sciencedirect.com/science/article/abs/pii/S1566253524005645)\
-Xingfeng Li, **Yuangang Pan**#, Yuan Sun, Yinghui Sun, Quansen Sun, Zhenwen Ren#, and Ivor W. Tsang\
+Xingfeng Li, **Yuangang Pan#**, Yuan Sun, Yinghui Sun, Quansen Sun, Zhenwen Ren#, and Ivor W. Tsang\
 *Information Fusion*. (2024). (IF:14.7, Q1)
 
 1. [**Generation with Nuanced Changes: Continuous Image-to-Image Translation with Adversarial Preferences**](https://ieeexplore.ieee.org/document/10752923)\
@@ -130,7 +130,7 @@ Xingfeng Li, **Yuangang Pan**, Yinghui Sun, Quansen Sun, Ivor W. Tsang, Zhenwen 
 *Proceedings of the 33rd International Joint Conference on Artificial Intelligence*. (2024).
 
 1. [**Generative Adversarial Ranking Nets**](https://jmlr.org/papers/v25/23-0461.html)\
-Yinghua Yao, **Yuangang Pan**#, Jing Li, Ivor W. Tsang, Xin Yao.\
+Yinghua Yao, **Yuangang Pan#**, Jing Li, Ivor W. Tsang, Xin Yao.\
 *Journal of Machine Learning Research*. (2024). [Code avaliable](https://github.com/EvaFlower/GARNet) (**Top-1 in Machine Learning**) (ICLR 2025 Journal track)
 
 1. [**BGAE: Auto-encoding Multi-view Bipartite Graph Clustering**](https://ieeexplore.ieee.org/abstract/document/10423800)\
@@ -150,11 +150,11 @@ Yinghua Yao, **Yuangang Pan**, Jing Li, Ivor W. Tsang, Xin Yao.\
 *Machine Learning*. (2023). Journal track of ACML 2023. (**IF:5.414, Q2**)
 
 1. **Taming Overconfident Prediction on Unlabelled Data from Hindsight**\
-Jing Li, **Yuangang Pan**#, and Ivor W. Tsang.\
+Jing Li, **Yuangang Pan#**, and Ivor W. Tsang.\
 *IEEE Transactions on Neural Networks and Learning Systems*. (2023). 10.1109/TNNLS.2023.3274845 (**IF:14.255, Q1**)
    
 1. **Earning Extra Performance from Restrictive Feedbacks**\
-Jing Li, **Yuangang Pan**#, Yueming Lyu, Yinghua Yao, Yulei Sui, and Ivor W. Tsang.\
+Jing Li, **Yuangang Pan#**, Yueming Lyu, Yinghua Yao, Yulei Sui, and Ivor W. Tsang.\
 *IEEE Transactions on Pattern Analysis and Machine Intelligence*. (2023). 10.1109/TPAMI.2023.3273249. (**IF:24.314, Q1**).
    
 1. **Coarse-to-Fine Contrastive Learning on Graphs**\
@@ -162,7 +162,7 @@ Peiyao Zhao, **Yuangang Pan**, Xin Li, Xu Chen, Ivor W. Tsang, and Lejian Liao.\
 *IEEE Transactions on Neural Networks and Learning Systems*. (2023). 10.1109/TNNLS.2022.3228556. (**IF:14.255, Q1**)
    
 1. **Differential-Critic GAN: Generating What You Want by a Cue of Preferences**\
-Yinghua Yao, **Yuangang Pan**#, Ivor W. Tsang, and Xin Yao.\
+Yinghua Yao, **Yuangang Pan#**, Ivor W. Tsang, and Xin Yao.\
 *IEEE Transactions on Neural Networks and Learning Systems*. (2022). 10.1109/TNNLS.2022.3197313. (**IF:14.255, Q1**)
    
 1. **Towards Equivalent Transformation of User Preferences in Cross Domain Recommendation**\
