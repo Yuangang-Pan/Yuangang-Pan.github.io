@@ -49,6 +49,10 @@ Jing Du, **Yuangang Pan**, Jiyang Jiang, Yue Liu, Ben C. P. Lam, Aletta Schutte,
 
 ## Publications in Machine Learning（# corresponding author)
 
+1. [**The Router Is Already in the ARMs: Disagreement-Guided Multi-Objective Test-Time Alignment for LLMs**](https://openreview.net/forum?id=c4Ev1YuUfc)\
+Kehan Liu, Jialin Zhang, Yinghua Yao, Zhiqiang Zhong, Fei Han, Xianquan Yan, Nancy F. Chen, **Yuangang Pan**. \
+*Proceedings of The 15th International Conference on Learning Representations (ICLR)*. (2027). [pdf](https://openreview.net/forum?id=c4Ev1YuUfc)
+
 1. [**KATA: KL-Aware Token-Level Capacity Allocation for Constrained Preference Optimization**](https://yuangang-pan.github.io/publications/)\
 Kehan Liu, Yinghua Yao, Zhiqiang Zhong, Lixin Duan, **Yuangang Pan**. \
 *Proceedings of the 41th AAAI Conference on Artificial Intelligence*. (2027). [pdf](https://yuangang-pan.github.io/publications/)
