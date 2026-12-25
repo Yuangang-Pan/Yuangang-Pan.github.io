@@ -9,7 +9,7 @@ I feel fortunate to work with this talented group of researchers and students ac
 
 ## Research Staff
 - **Dr. Lin Jiaqi** (CFAR A*STAR Since Aug 2025) (**IJCAI**×1，**AAAI**×1)
-- **Dr. Piao Tong** (SIAS UESTC Since Nov 2026)
+- **Dr. Piao Tong** (Postdoc under Prof. Lixin Duan, SIAS, UESTC; working with me since Nov 2026)
 
 ## Current students
 - **Andrea Zerio** (PhD Mar 2026 from Aalborg University Copenhagen, Denmark)
